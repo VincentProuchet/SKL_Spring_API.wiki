@@ -1,5 +1,3 @@
-# Bienvenue 
-
 ## principe du projet 
 
  Le Squelette d'APÏ Spring utilisant uniquement du Spring security pour la sécurité 
